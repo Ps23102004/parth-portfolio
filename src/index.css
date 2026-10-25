@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/telemetry.css";
+
+@theme {
+  --color-paper: #FAF8F5;
+  --color-paper-warm: #F4EFE6;
+  --color-paper-inset: #EDE6DA;
+  --color-ink: #1C1917;
+  --color-ink-muted: #78716C;
+  --color-orange: #FF5722;
+  --color-frost: #E0F2FE;
+  --color-sage: #ECFDF5;
+
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Geist Mono', ui-monospace, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  overflow-x: hidden;
+  selection-background-color: rgba(255, 87, 34, 0.2);
+  selection-color: #1C1917;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  letter-spacing: -0.025em;
+}
+
+.font-editorial-serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
